@@ -85,7 +85,7 @@ os.environ["GOOGLE_API_KEY"] = "your_key"
 ## 📊 Key Results
 
 * ⚡ **Cost-Efficient Inference** using Groq & Gemini free tiers
-* 🎯 **High Accuracy** via hybrid text + vision extraction
+* 🎯 Structured, schema-validated extraction combining text and vision
 * 🔍 **Full Observability** with LangGraph workflow tracing
 * 🤖 **Autonomous Decision-Making** via conditional routing
 
@@ -114,7 +114,7 @@ os.environ["GOOGLE_API_KEY"] = "your_key"
 ## 📝 Author
 
 **Hajar Boutayeb**
-Master’s Student in Data Science & Big Data
+Junior Data Scientist / AI Engineer — Master's in Data Science & Big Data (FSBM, Casablanca)
 
 ---
 
