@@ -114,7 +114,7 @@ os.environ["GOOGLE_API_KEY"] = "your_key"
 ## 📝 Author
 
 **Hajar Boutayeb**
-Data Scientist / AI Engineer — Master Data Science & Big Data (FSBM, Casablanca)
+Data Scientist / Data Analyst — Master Data Science & Big Data (FSBM, Casablanca)
 
 ---
 
